@@ -1,0 +1,107 @@
+
+#startsida{
+
+    background-color: black;
+    color: white;
+    padding: 3px;
+}
+
+
+
+.Header{
+    display: flex;
+    justify-content: flex-end;
+    gap: 20px;
+    
+}
+.Hero-section{
+ height: 300px;
+    background-image: url('Chocklad.jpg');
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+} 
+.Hero-content{
+background-color: rgba(0, 0, 0, 0.6);
+  color: white;
+  padding: 2rem;
+  border-radius: 8px;
+  text-align: center;
+  font-family: sans-serif;
+}
+
+.Main {
+   
+   
+   
+}
+.footer{
+ display: flex;
+ justify-content: flex-end;
+ padding: 15px;
+ gap: 20px;
+
+}
+
+.boxholder{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 10px;
+
+}
+
+
+
+.box1{
+      background-image: url('1chocklad.jpg');
+    background-size: cover;
+    background-position: center;
+   
+    border: solid;
+    width: 200px;
+    height: 200px;
+    margin-top: 15px;
+
+    
+}
+
+.box2{
+
+     background-image: url('2chocklad.jpg');
+    background-size: cover;
+    background-position: center;
+    border: solid;
+    width: 200px;
+    height: 200px;
+    margin-top: 15px;
+}
+
+.box3{
+
+    background-image: url('chkclad3.jpg');
+    background-size: cover;
+    background-position: center;
+    border: solid;
+    width: 200px;
+    height: 200px;
+    margin-top: 15px;
+}
+
+
+.produkter{
+     margin-left: 270px;
+     margin-bottom: auto;
+     
+}
+
+
+h4{
+    background-color: chartreuse;
+}
